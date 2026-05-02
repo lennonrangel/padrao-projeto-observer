@@ -2,11 +2,18 @@
 
 Projeto desenvolvido para a disciplina de **Arquitetura e Projeto de Software**.
 
-## Descrição
-
 Este projeto demonstra a implementação do padrão comportamental **Observer**, que tem como objetivo definir uma dependência um-para-muitos entre objetos, de modo que quando um objeto muda de estado, todos os seus dependentes são notificados e atualizados automaticamente.
 
 O padrão foi aplicado em conjunto com o padrão **State** para notificar os estados de uma **conta bancária** a cada mudança. Sempre que o estado da conta é alterado, os observadores registrados recebem a notificação automaticamente.
+
+## Diagrama de Classes:
+
+<img width="1546" height="1099" alt="Image" src="https://github.com/user-attachments/assets/b1ac9848-7ffa-4ddd-981e-9791dbe5dc42" />
+<br/>
+
+## Diagrama de Estado:
+
+<img width="1248" height="1132" alt="Image" src="https://github.com/user-attachments/assets/e29bff6c-a27a-4f6a-90ab-6628a81ec61b" />
 
 ## Estrutura
 
